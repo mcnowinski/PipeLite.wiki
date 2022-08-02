@@ -2,7 +2,7 @@ When working on a large python project, you often need to install third party pa
 
 Third-party software gets updated periodically, and it is not uncommon for projects to break due to updated packages. This is why it can be helpful to take a snapshot of the exact versions of each third-party package that a project uses. You will often find something that looks like this, called requirements.txt in Python projects:
 
-[requirements.txt](../../raw/main/md/images/requirements.txt.jog.jpg)
+[requirements.txt](../raw/main/md/images/requirements.txt.jog.jpg)
 
 When older or newer versions of packages are already installed onto machines, code can often break. That is why it is helpful to use a tool called **virtual environments**. When you create a virtual environment, you are installing a python environment that is a completely blank slate, with no packages installed. It is common to create separate virtual environments for each software project you run locally on your computer. With that blank slate, you can then install the exact version of each package that the developer has on their computer, ensuring that the code will run correctly.
 
