@@ -37,7 +37,7 @@ where the [name] is the name of your environment, e.g "astro" This will create 
 
 Now, you can tell you are in your new environment if the name appears in parentheses in your terminal:
 
-![python command line](../../raw/main/md/images/python_environment.jpg)
+![python command line][../raw/main/md/images/python_environment.jpg)
 
 [5] Next, if you want your new python environment to be recognized by Jupyter Notebook, you must install the ipykernel package to your new environment:
 
