@@ -51,7 +51,7 @@ pip install ipykernel
 python -m ipykernel install --user --name=[name]
 ```
 
-[7] Finally, to install the required packages for your project, run this command in your virtual environment.
+[7] [OPTIONAL] To install the required packages for your project, run this command in your virtual environment.
 
 ```
 pip install -r path/to/requirements.txt
