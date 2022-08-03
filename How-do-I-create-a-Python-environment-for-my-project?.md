@@ -27,7 +27,7 @@ python --version
 python -m venv [name]
 ```
 
-where the [name] is the name of your environment, e.g "astro" This will create a sub-folder (e.g., pipelite) containing your environment.
+where the [name] is the name of your environment, e.g "astro" This will create a sub-folder (e.g., astro) containing your environment.
 
 [4] Next, you can start running your new environment in the terminal with the following command:
 
@@ -35,7 +35,7 @@ where the [name] is the name of your environment, e.g "astro" This will create 
 [name]\Scripts\activate.bat
 ```
 
-Now, you can tell you are in your new environment if the name appears in parentheses in your terminal:
+You can confirm that you are in your new environment if the name appears in parentheses in your terminal:
 
 ![python command line](../raw/main/md/images/python_environment.jpg)
 
@@ -45,13 +45,13 @@ Now, you can tell you are in your new environment if the name appears in parenth
 pip install ipykernel
 ```
 
-[6] Once this is done, add the environment to your Jupyter notebook path with the following:
+[6] Once this is done, add the new environment to your Jupyter notebook path with the following:
 
 ```
 python -m ipykernel install --user --name=[name]
 ```
 
-[7] Install the required packages for your project, running this command in your virtual environment.
+[7] Finally, to install the required packages for your project, run this command in your virtual environment.
 
 ```
 pip install -r path/to/requirements.txt
